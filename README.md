@@ -1,5 +1,4 @@
-::: {align="center"}
-`<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:343A40,100:737373&height=220&section=header&text=ZUROKING&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20in%20Progress%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" />`{=html}
+::: {align="center"}`<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:343A40,100:737373&height=220&section=header&text=ZUROKING&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20in%20Progress%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" />`{=html}
 
 # ZuroKing
 
