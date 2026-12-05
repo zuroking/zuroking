@@ -1,5 +1,5 @@
-::: {align="center"}
-`<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:343A40,100:737373&height=220&section=header&text=ZUROKING&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20in%20Progress%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" />`{=html}
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:343A40,100:737373&height=220&section=header&text=ZUROKING&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20in%20Progress%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" />
 
 # ZuroKing
 
@@ -11,13 +11,12 @@
 [![Telegram](https://img.shields.io/badge/Telegram-%40Zuroking-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Zuroking)
 [![Email](https://img.shields.io/badge/Email-Contact-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zuroking69@gmail.com)
 
-`<br>`{=html}
+<br>
 
-`<a href="README.md">`{=html}English`</a>`{=html} ·
-`<a href="README_zh.md">`{=html}中文`</a>`{=html}
-:::
-
-------------------------------------------------------------------------
+<a href="README.md">English</a> ·
+<a href="README_zh.md">中文</a>
+</div>
+---
 
 ## `$ whoami`
 
@@ -81,11 +80,25 @@ Nexora хранит заметки в виде обычных Markdown-файл�
 ориентировано на локальную работу и не требует аккаунта, сервера или
 облачного сервиса.
 
-**Основные возможности** - Рабочее пространство Rust 2021. - Локальное
+**Основные возможности**
+
+- Рабочее пространство Rust 2021.
+- Локальное хранилище на основе Markdown.
+- Wikilinks, backlinks, теги и граф заметок.
+- Режимы поиска Keyword, semantic-style lexical и Hybrid.
+- Табличные и карточные представления Bases-lite.
+- Снимки заметок, обнаружение конфликтов и восстановление версий.
+- Офлайн CLI.
+- Этапы разработки v1 и v1.1 завершены.
+- В README репозитория указано: **271 пройденный тест, 0 ошибок**.
+
+- Рабочее пространство Rust 2021. - Локальное
 хранилище на основе Markdown. - Wikilinks, backlinks, теги и граф
-заметок. - Режимы поиска Keyword, semantic-style lexical и Hybrid. -
+заметок.
+- Режимы поиска Keyword, semantic-style lexical и Hybrid. -
 Табличные и карточные представления Bases-lite. - Снимки заметок,
-обнаружение конфликтов и восстановление версий. - Офлайн CLI. - Этапы
+обнаружение конфликтов и восстановление версий.
+- Офлайн CLI. - Этапы
 разработки v1 и v1.1 завершены. - В README репозитория указано: **271
 пройденный тест, 0 ошибок**.
 
@@ -97,9 +110,23 @@ Nexora хранит заметки в виде обычных Markdown-файл�
 исследовании, реализации и проверке кода. Они являются частью рабочего
 процесса, но не заменяют изучение основ программирования.
 
-**Редакторы и среды разработки** - Visual Studio Code - Zed
+**Редакторы и среды разработки**
 
-**AI-инструменты** - OpenCode - Claude Code - GitHub Copilot - ChatGPT -
+- Visual Studio Code
+- Zed
+
+- Visual Studio Code - Zed
+
+**AI-инструменты**
+
+- OpenCode
+- Claude Code
+- GitHub Copilot
+- ChatGPT
+- Claude
+- Gemini
+
+- OpenCode - Claude Code - GitHub Copilot - ChatGPT -
 Claude - Gemini
 
 ## `$ principles`
@@ -115,27 +142,26 @@ Claude - Gemini
 
 ## `$ github --stats`
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=zuroking&show_icons=true&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB&icon_color=9CA3AF&rank_icon=github" alt="Статистика GitHub" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuroking&layout=compact&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB" alt="Популярные языки" />`{=html}
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zuroking&show_icons=true&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB&icon_color=9CA3AF&rank_icon=github" alt="Статистика GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuroking&layout=compact&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB" alt="Популярные языки" />
 
-`<img src="https://streak-stats.demolab.com?user=zuroking&hide_border=true&background=00000000&ring=9CA3AF&fire=9CA3AF&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub streak" />`{=html}
+<img src="https://streak-stats.demolab.com?user=zuroking&hide_border=true&background=00000000&ring=9CA3AF&fire=9CA3AF&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub streak" />
 
-`<img src="https://github-readme-activity-graph.vercel.app/graph?username=zuroking&bg_color=00000000&color=9CA3AF&line=737373&point=D1D5DB&area=true&hide_border=true" alt="График активности" />`{=html}
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zuroking&bg_color=00000000&color=9CA3AF&line=737373&point=D1D5DB&area=true&hide_border=true" alt="График активности" />
 
-`<img src="https://github-profile-trophy.vercel.app/?username=zuroking&theme=flat&no-frame=true&no-bg=true&margin-w=8&title=Commits,Repositories,Stars,Followers" alt="GitHub trophies" />`{=html}
+<img src="https://github-profile-trophy.vercel.app/?username=zuroking&theme=flat&no-frame=true&no-bg=true&margin-w=8&title=Commits,Repositories,Stars,Followers" alt="GitHub trophies" />
 
 ![Просмотры
 профиля](https://komarev.com/ghpvc/?username=zuroking&style=flat-square&color=737373&label=PROFILE+VIEWS)
-:::
+</div>
+---
 
-------------------------------------------------------------------------
-
-::: {align="center"}
+<div align="center">
 **Изучаю ИИ. Разрабатываю программы. Двигаюсь шаг за шагом.**
 
 [GitHub](https://github.com/zuroking) ·
 [Telegram](https://t.me/Zuroking) · [Email](mailto:zuroking69@gmail.com)
 
-`<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:737373,50:343A40,100:000000&height=110&section=footer" />`{=html}
-:::
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:737373,50:343A40,100:000000&height=110&section=footer" />
+</div>
