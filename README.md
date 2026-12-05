@@ -1,4 +1,5 @@
-::: {align="center"}`<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:343A40,100:737373&height=220&section=header&text=ZUROKING&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20in%20Progress%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" />`{=html}
+<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:343A40,100:737373&height=220&section=header&text=ZUROKING&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Engineer%20in%20Progress%20%7C%20Software%20Developer&descAlignY=60&descSize=17&animation=fadeIn" />
 
 # ZuroKing
 
@@ -10,17 +11,16 @@
 [![Telegram](https://img.shields.io/badge/Telegram-%40Zuroking-2AABEE?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Zuroking)
 [![Email](https://img.shields.io/badge/Email-Contact-555555?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zuroking69@gmail.com)
 
-`<br>`{=html}
+<br>
 
-`<a href="README_ru.md">`{=html}Русский`</a>`{=html} ·
-`<a href="README_zh.md">`{=html}中文`</a>`{=html}
+<a href="README_ru.md">Русский</a> ·
+<a href="README_zh.md">中文</a>
 
-`<br>`{=html}`<br>`{=html}
+<br><br>
 
-`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=9CA3AF&center=true&vCenter=true&width=760&lines=Learning+AI.+Engineering+Software.;Exploring+LLMs+and+Transformer+architectures.;Building+projects+and+learning+through+experimentation." alt="Typing introduction" />`{=html}
-:::
-
-------------------------------------------------------------------------
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1300&color=9CA3AF&center=true&vCenter=true&width=760&lines=Learning+AI.+Engineering+Software.;Exploring+LLMs+and+Transformer+architectures.;Building+projects+and+learning+through+experimentation." alt="Typing introduction" />
+</div>
+---
 
 ## `$ whoami`
 
@@ -82,9 +82,23 @@ desktop workspace for organizing and connecting knowledge. It is
 designed to work locally without requiring an account, server, or cloud
 service.
 
-**Highlights** - Rust 2021 workspace. - Markdown-based local vault. -
+**Highlights**
+
+- Rust 2021 workspace.
+- Markdown-based local vault.
+- Wikilinks, backlinks, tags, and graph view.
+- Keyword, semantic-style lexical, and hybrid search modes.
+- Bases-lite table and card views.
+- Note snapshots, conflict detection, and restore workflow.
+- Offline CLI.
+- v1 and v1.1 development milestones completed.
+- Repository reports **271 passing tests and 0 failures**.
+
+- Rust 2021 workspace.
+- Markdown-based local vault. -
 Wikilinks, backlinks, tags, and graph view. - Keyword, semantic-style
-lexical, and hybrid search modes. - Bases-lite table and card views. -
+lexical, and hybrid search modes.
+- Bases-lite table and card views. -
 Note snapshots, conflict detection, and restore workflow. - Offline
 CLI. - v1 and v1.1 development milestones completed. - Repository
 reports **271 passing tests and 0 failures**.
@@ -97,9 +111,23 @@ I use AI-assisted development tools to support research, implementation,
 and code review. They are part of my workflow---not a replacement for
 learning the fundamentals.
 
-**Editors & development environments** - Visual Studio Code - Zed
+**Editors & development environments**
 
-**AI development tools** - OpenCode - Claude Code - GitHub Copilot -
+- Visual Studio Code
+- Zed
+
+- Visual Studio Code - Zed
+
+**AI development tools**
+
+- OpenCode
+- Claude Code
+- GitHub Copilot
+- ChatGPT
+- Claude
+- Gemini
+
+- OpenCode - Claude Code - GitHub Copilot -
 ChatGPT - Claude - Gemini
 
 ## `$ principles`
@@ -115,27 +143,26 @@ ChatGPT - Claude - Gemini
 
 ## `$ github --stats`
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=zuroking&show_icons=true&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB&icon_color=9CA3AF&rank_icon=github" alt="GitHub statistics" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuroking&layout=compact&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB" alt="Most used languages" />`{=html}
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zuroking&show_icons=true&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB&icon_color=9CA3AF&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zuroking&layout=compact&hide_border=true&bg_color=00000000&title_color=9CA3AF&text_color=D1D5DB" alt="Most used languages" />
 
-`<img src="https://streak-stats.demolab.com?user=zuroking&hide_border=true&background=00000000&ring=9CA3AF&fire=9CA3AF&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub streak" />`{=html}
+<img src="https://streak-stats.demolab.com?user=zuroking&hide_border=true&background=00000000&ring=9CA3AF&fire=9CA3AF&currStreakLabel=D1D5DB&sideLabels=9CA3AF&dates=9CA3AF" alt="GitHub streak" />
 
-`<img src="https://github-readme-activity-graph.vercel.app/graph?username=zuroking&bg_color=00000000&color=9CA3AF&line=737373&point=D1D5DB&area=true&hide_border=true" alt="Contribution activity graph" />`{=html}
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=zuroking&bg_color=00000000&color=9CA3AF&line=737373&point=D1D5DB&area=true&hide_border=true" alt="Contribution activity graph" />
 
-`<img src="https://github-profile-trophy.vercel.app/?username=zuroking&theme=flat&no-frame=true&no-bg=true&margin-w=8&title=Commits,Repositories,Stars,Followers" alt="GitHub trophies" />`{=html}
+<img src="https://github-profile-trophy.vercel.app/?username=zuroking&theme=flat&no-frame=true&no-bg=true&margin-w=8&title=Commits,Repositories,Stars,Followers" alt="GitHub trophies" />
 
 ![Profile
 views](https://komarev.com/ghpvc/?username=zuroking&style=flat-square&color=737373&label=PROFILE+VIEWS)
-:::
+</div>
+---
 
-------------------------------------------------------------------------
-
-::: {align="center"}
+<div align="center">
 **Learning AI. Engineering software. Building step by step.**
 
 [GitHub](https://github.com/zuroking) ·
 [Telegram](https://t.me/Zuroking) · [Email](mailto:zuroking69@gmail.com)
 
-`<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:737373,50:343A40,100:000000&height=110&section=footer" />`{=html}
-:::
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:737373,50:343A40,100:000000&height=110&section=footer" />
+</div>
